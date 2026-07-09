@@ -1,0 +1,54 @@
+.liquid-bg {
+    -fx-background-color: linear-gradient(to bottom right, #1A0533, #4A157D, #801B6B);
+}
+
+.glass-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 20px;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 20px;
+
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.5), 20, 0, 0, 15);
+}
+
+.glass-button {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.15) 100%);
+
+    -fx-text-fill: #1E202F;
+    -fx-font-weight: bold;
+    -fx-font-family: "Tahoma";
+    -fx-font-size: 14px;
+
+    -fx-border-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2));
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+    -fx-border-width: 1.5px;
+
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 255, 255, 0.2), 8, 0, 0, 2);
+}
+
+.glass-button:hover, .glass-button:focused:hover {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.3) 100%);
+    -fx-border-color: linear-gradient(to bottom, #FFFFFF, rgba(0, 255, 255, 0.5));
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 255, 255, 0.6), 14, 0, 0, 0);
+    -fx-text-fill: #000000;
+}
+
+.glass-button:focused {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.15) 100%);
+    -fx-border-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2));
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 255, 255, 0.2), 8, 0, 0, 2);
+    -fx-text-fill: #1E202F;
+}
+
+.glass-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-underline: false;
+    -fx-cursor: hand;
+}
+
+.glass-link:hover {
+    -fx-text-fill: #7fd3ff;
+}
