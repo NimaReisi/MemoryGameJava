@@ -50,7 +50,7 @@ This repository is part of my Java learning journey and is intended as a practic
 
 You can download the latest version from the **Releases** section:
 
-👉 https://github.com/NimaReisi/MemoryGame/releases
+👉 https://github.com/NimaReisi/MemoryGameJava/releases
 
 ---
 
